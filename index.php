@@ -10,56 +10,77 @@
     <title>Project Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
+        body {
+            background: linear-gradient(135deg, #f3e7e9, #e3f2fd);
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
         .dashboard-container {
-            max-width: 800px;
+            max-width: 1200px;
             margin: 20px auto;
             padding: 20px;
-            background: linear-gradient(135deg, #e0e7ff, #f0f4f8);
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
         .header {
             text-align: center;
-            color: #1e3a8a;
-            margin-bottom: 20px;
+            padding: 2rem 1rem;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
         }
         .header h1 {
             font-size: 2.5rem;
-            font-weight: 700;
-            letter-spacing: 0.5px;
+            font-weight: 800;
+            color: #2c3e50;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
         }
         .link-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-            padding: 20px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.5rem;
+            padding: 0 1rem;
         }
         .link-card {
             background: white;
-            padding: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
             text-align: center;
-            transition: transform 0.2s ease;
+            transition: all 0.3s ease;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
         .link-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+            background: #ffffff;
         }
         .link-card a {
             display: block;
-            color: #2563eb;
-            font-size: 1.2rem;
+            color: #3498db;
+            font-size: 1.3rem;
             font-weight: 600;
             text-decoration: none;
-            transition: color 0.2s ease;
+            transition: color 0.3s ease;
         }
         .link-card a:hover {
-            color: #1e40af;
+            color: #2980b9;
+            text-decoration: underline;
         }
         @media (max-width: 640px) {
+            .header h1 {
+                font-size: 2rem;
+            }
             .link-grid {
                 grid-template-columns: 1fr;
+            }
+            .link-card {
+                height: 120px;
             }
         }
     </style>
@@ -74,10 +95,13 @@
                 <a href="todolist.php" target="_blank">To-Do List</a>
             </div>
             <div class="link-card">
-                <a href="gallery.php" target="_blank">Photo Gallery</a>
+                <a href="student/index.php" target="_blank">Student Management</a>
             </div>
             <div class="link-card">
-                <a href="pokemon.php" target="_blank">Pokemon</a>
+                <a href="expense_money.php" target="_blank">Expense Tracker</a>
+            </div>
+            <div class="link-card">
+                <a href="pokemon.php" target="_blank">Pokémon</a>
             </div>
             <div class="link-card">
                 <a href="weather.php" target="_blank">Weather</a>
@@ -87,6 +111,12 @@
             </div>
             <div class="link-card">
                 <a href="blob.php" target="_blank">Blob</a>
+            </div>            
+            <div class="link-card">
+                <a href="gallery.php" target="_blank">Photo Gallery</a>
+            </div>
+            <div class="link-card">
+                <a href="snake.php" target="_blank">Snake Game</a>
             </div>
         </div>
     </div>
