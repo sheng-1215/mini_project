@@ -98,7 +98,7 @@
                 <a href="student/index.php" target="_blank">Student Management</a>
             </div>
             <div class="link-card">
-                <a href="expense_money.php" target="_blank">Expense Tracker</a>
+                <a href="expenses_money.php" target="_blank">Expense Tracker</a>
             </div>
             <div class="link-card">
                 <a href="pokemon.php" target="_blank">Pokémon</a>
